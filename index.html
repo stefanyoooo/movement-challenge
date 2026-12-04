@@ -17,10 +17,10 @@
    ===================================================================== */
 const DATA = {
   "currentWeek": {
-    "number": 6,
+    "number": 8,
     "dates": {
-      "zh": "11月16–22日",
-      "en": "Nov 16–22"
+      "zh": "11月30日–12月6日",
+      "en": "Nov 30–Dec 6"
     },
     "status": {
       "zh": "進行中",
@@ -28,18 +28,18 @@ const DATA = {
     },
     "rows": [
       {
-        "name": "Vicky",
+        "name": "Patrick",
         "goals": "0.0",
-        "minutes": "196.4",
+        "minutes": "233.2",
         "progress": "100%",
         "exercise": "80.0",
         "total": "80.0",
         "rank": 1
       },
       {
-        "name": "Clem",
+        "name": "Vicky",
         "goals": "0.0",
-        "minutes": "133.7",
+        "minutes": "225.0",
         "progress": "100%",
         "exercise": "80.0",
         "total": "80.0",
@@ -48,24 +48,141 @@ const DATA = {
       {
         "name": "Carmen",
         "goals": "0.0",
-        "minutes": "106.1",
-        "progress": "88.4%",
-        "exercise": "77.0",
-        "total": "77.0",
-        "rank": 3
+        "minutes": "207.2",
+        "progress": "100%",
+        "exercise": "80.0",
+        "total": "80.0",
+        "rank": 1
       },
       {
-        "name": "Patrick",
+        "name": "Clem",
         "goals": "0.0",
-        "minutes": "42.5",
-        "progress": "35.4%",
-        "exercise": "23.0",
-        "total": "23.0",
+        "minutes": "94.0",
+        "progress": "78.3%",
+        "exercise": "70.3",
+        "total": "70.3",
         "rank": 4
+      },
+      {
+        "name": "Dodo",
+        "goals": "0.0",
+        "minutes": "60.0",
+        "progress": "50.0%",
+        "exercise": "40.0",
+        "total": "40.0",
+        "rank": 5
+      },
+      {
+        "name": "Stef",
+        "goals": "0.0",
+        "minutes": "60.0",
+        "progress": "50.0%",
+        "exercise": "40.0",
+        "total": "40.0",
+        "rank": 5
       }
     ]
   },
   "previousWeeks": [
+    {
+      "number": 7,
+      "dates": {
+        "zh": "11月23–29日",
+        "en": "Nov 23–29"
+      },
+      "rows": [
+        {
+          "name": "Carmen",
+          "goals": "0.0",
+          "minutes": "530.1",
+          "progress": "100%",
+          "exercise": "80.0",
+          "total": "80.0",
+          "rank": 1
+        },
+        {
+          "name": "Patrick",
+          "goals": "0.0",
+          "minutes": "221.5",
+          "progress": "100%",
+          "exercise": "80.0",
+          "total": "80.0",
+          "rank": 1
+        },
+        {
+          "name": "Vicky",
+          "goals": "0.0",
+          "minutes": "137.6",
+          "progress": "100%",
+          "exercise": "80.0",
+          "total": "80.0",
+          "rank": 1
+        },
+        {
+          "name": "Clem",
+          "goals": "0.0",
+          "minutes": "131.3",
+          "progress": "100%",
+          "exercise": "80.0",
+          "total": "80.0",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "dates": {
+        "zh": "11月16–22日",
+        "en": "Nov 16–22"
+      },
+      "rows": [
+        {
+          "name": "Vicky",
+          "goals": "0.0",
+          "minutes": "265.7",
+          "progress": "100%",
+          "exercise": "80.0",
+          "total": "80.0",
+          "rank": 1
+        },
+        {
+          "name": "Carmen",
+          "goals": "0.0",
+          "minutes": "203.1",
+          "progress": "100%",
+          "exercise": "80.0",
+          "total": "80.0",
+          "rank": 1
+        },
+        {
+          "name": "Clem",
+          "goals": "0.0",
+          "minutes": "178.7",
+          "progress": "100%",
+          "exercise": "80.0",
+          "total": "80.0",
+          "rank": 1
+        },
+        {
+          "name": "Dodo",
+          "goals": "0.0",
+          "minutes": "141.3",
+          "progress": "100%",
+          "exercise": "80.0",
+          "total": "80.0",
+          "rank": 1
+        },
+        {
+          "name": "Patrick",
+          "goals": "0.0",
+          "minutes": "90.3",
+          "progress": "75.3%",
+          "exercise": "67.7",
+          "total": "67.7",
+          "rank": 5
+        }
+      ]
+    },
     {
       "number": 5,
       "dates": {
@@ -92,21 +209,21 @@ const DATA = {
           "rank": 1
         },
         {
+          "name": "Carmen",
+          "goals": "0.0",
+          "minutes": "131.8",
+          "progress": "100%",
+          "exercise": "80.0",
+          "total": "80.0",
+          "rank": 1
+        },
+        {
           "name": "Vicky",
           "goals": "0.0",
           "minutes": "114.7",
           "progress": "95.5%",
           "exercise": "79.5",
           "total": "79.5",
-          "rank": 3
-        },
-        {
-          "name": "Carmen",
-          "goals": "0.0",
-          "minutes": "70.9",
-          "progress": "59.1%",
-          "exercise": "50.8",
-          "total": "50.8",
           "rank": 4
         },
         {
@@ -573,11 +690,17 @@ const DATA = {
     },
     {
       "week": "W7",
-      "dates": null
+      "dates": {
+        "zh": "11月23–29日",
+        "en": "Nov 23–29"
+      }
     },
     {
       "week": "W8",
-      "dates": null
+      "dates": {
+        "zh": "11月30日–12月6日",
+        "en": "Nov 30–Dec 6"
+      }
     },
     {
       "week": "W9",
